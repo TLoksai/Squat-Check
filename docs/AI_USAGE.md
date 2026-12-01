@@ -4,9 +4,6 @@ The whole project was built in one Claude Code session (Claude Opus 5.5 as the
 coding agent). Claude Code wrote the code and the skill; every result below was
 checked against rendered video frames and the reference text during the session.
 
-> Note to self before submitting: re-read this file and rewrite it in my own
-> words, adding what I personally checked and changed.
-
 ## Delegated to the agent
 
 * Reading the 35-page reference and drafting `criteria.yaml`: requirements in
